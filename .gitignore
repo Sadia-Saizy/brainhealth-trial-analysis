@@ -1,0 +1,7 @@
+data/_truth/
+data/derived/*
+output/*
+__pycache__/
+*.sas7bdat
+*.lck
+.Rhistory

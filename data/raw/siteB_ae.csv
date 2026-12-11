@@ -1,0 +1,151 @@
+pid,ae_date,ae_type,serious,related
+B1003,02/28/2024,Musculoskeletal pain,0,0
+B1005,09/10/2024,Musculoskeletal pain,0,0
+B1005,11/01/2024,Fall,0,0
+B1006,04/07/2025,Cardiovascular,0,0
+B1007,08/17/2024,Musculoskeletal pain,0,0
+B1008,10/21/2024,Other,0,1
+B1009,06/01/2025,Cardiovascular,0,0
+B1012,01/19/2025,Other,0,0
+B1014,01/13/2024,Musculoskeletal pain,0,0
+B1016,12/20/2025,Hypoglycemia,0,0
+B1016,07/31/2025,Musculoskeletal pain,0,0
+B1018,02/25/2025,Other,0,1
+B1019,12/21/2024,Fall,0,0
+B1020,02/05/2025,Musculoskeletal pain,0,0
+B1026,01/10/2025,Musculoskeletal pain,0,0
+B1027,09/28/2024,Hypoglycemia,0,0
+B1029,01/19/2025,Musculoskeletal pain,0,0
+B1029,07/27/2025,Other,0,0
+B1031,12/12/2024,Cardiovascular,0,0
+B1034,08/08/2024,Cardiovascular,0,0
+B1037,07/19/2025,Fall,0,0
+B1038,08/04/2025,Cardiovascular,0,0
+B1042,06/19/2024,Musculoskeletal pain,0,0
+B1046,06/02/2024,Musculoskeletal pain,0,1
+B1046,09/05/2024,Musculoskeletal pain,0,0
+B1048,11/07/2023,Fall,1,0
+B1049,04/22/2024,Other,0,0
+B1050,12/19/2025,Cardiovascular,0,0
+B1050,03/05/2025,Hypoglycemia,0,0
+B1051,04/02/2024,Cardiovascular,0,0
+B1051,10/17/2023,Fall,0,0
+B1055,08/13/2025,Other,0,0
+B1056,03/13/2024,Fall,0,0
+B1059,06/24/2024,Fall,0,0
+B1059,10/04/2024,Fall,0,0
+B1062,06/06/2023,Musculoskeletal pain,0,0
+B1064,06/10/2025,Cardiovascular,0,0
+B1064,10/23/2024,Hypoglycemia,0,0
+B1066,01/12/2025,Musculoskeletal pain,0,1
+B1066,06/29/2024,Fall,0,1
+B1067,12/12/2024,Fall,0,0
+B1068,01/09/2025,Hypoglycemia,0,0
+B1069,01/01/2024,Other,0,0
+B1070,09/21/2025,Musculoskeletal pain,0,0
+B1070,03/22/2025,Fall,0,0
+B1071,04/09/2023,Hypoglycemia,0,0
+B1072,03/28/2023,Musculoskeletal pain,1,0
+B1072,03/24/2023,Musculoskeletal pain,0,0
+B1075,05/19/2024,Musculoskeletal pain,0,0
+B1075,12/11/2025,Musculoskeletal pain,0,1
+B1076,04/02/2025,Fall,1,0
+B1079,02/05/2025,Other,0,0
+B1081,10/27/2023,Hypoglycemia,0,0
+B1087,10/17/2024,Fall,0,0
+B1089,05/24/2024,Musculoskeletal pain,0,0
+B1090,07/25/2024,Cardiovascular,0,0
+B1091,11/13/2023,Fall,0,1
+B1092,09/04/2023,Musculoskeletal pain,0,0
+B1094,11/14/2024,Musculoskeletal pain,0,1
+B1094,07/09/2025,Other,0,0
+B1097,07/06/2025,Cardiovascular,0,1
+B1098,03/11/2025,Fall,0,0
+B1098,02/15/2025,Musculoskeletal pain,0,0
+B1098,08/20/2025,Other,0,0
+B1099,02/28/2024,Musculoskeletal pain,0,0
+B1101,04/05/2025,Other,0,0
+B1102,05/21/2024,Fall,0,0
+B1102,07/04/2023,Musculoskeletal pain,0,0
+B1106,10/13/2024,Cardiovascular,0,0
+B1106,10/11/2024,Fall,0,0
+B1110,05/01/2024,Cardiovascular,0,0
+B1110,04/07/2024,Other,0,0
+B1114,11/26/2023,Musculoskeletal pain,1,0
+B1116,12/01/2025,Musculoskeletal pain,0,0
+B1117,02/24/2023,Other,1,0
+B1122,09/21/2025,Musculoskeletal pain,0,0
+B1125,12/09/2024,Cardiovascular,0,0
+B1127,09/11/2024,Musculoskeletal pain,0,0
+B1127,10/23/2023,Musculoskeletal pain,0,0
+B1131,05/21/2024,Musculoskeletal pain,0,0
+B1131,11/14/2023,Fall,0,0
+B1133,10/13/2025,Other,0,0
+B1134,03/18/2024,Other,0,0
+B1134,05/18/2024,Musculoskeletal pain,0,1
+B1134,09/28/2024,Other,0,0
+B1135,07/26/2023,Musculoskeletal pain,0,0
+B1137,07/10/2024,Musculoskeletal pain,1,0
+B1142,09/15/2024,Musculoskeletal pain,0,0
+B1143,12/22/2024,Musculoskeletal pain,0,0
+B1144,07/06/2024,Musculoskeletal pain,0,0
+B1147,12/15/2025,Musculoskeletal pain,0,0
+B1149,12/11/2023,Cardiovascular,0,0
+B1149,06/26/2025,Musculoskeletal pain,0,0
+B1150,08/27/2023,Other,0,1
+B1150,08/27/2023,Fall,0,0
+B1151,09/14/2024,Musculoskeletal pain,0,1
+B1153,10/13/2024,Fall,0,0
+B1153,11/13/2024,Musculoskeletal pain,0,0
+B1154,06/21/2024,Other,0,1
+B1155,09/20/2024,Musculoskeletal pain,0,0
+B1155,08/24/2025,Musculoskeletal pain,0,0
+B1158,01/22/2025,Fall,0,1
+B1159,10/25/2024,Musculoskeletal pain,0,0
+B1165,11/05/2025,Hypoglycemia,0,0
+B1167,08/14/2023,Musculoskeletal pain,0,0
+B1168,05/20/2024,Other,0,0
+B1171,12/09/2024,Fall,0,1
+B1172,08/19/2024,Hypoglycemia,0,0
+B1175,04/19/2024,Musculoskeletal pain,0,1
+B1175,07/30/2024,Musculoskeletal pain,0,0
+B1175,03/08/2024,Hypoglycemia,0,0
+B1176,12/02/2023,Musculoskeletal pain,1,0
+B1177,07/05/2024,Musculoskeletal pain,0,0
+B1179,04/28/2026,Fall,0,1
+B1184,05/28/2023,Musculoskeletal pain,1,0
+B1185,06/07/2025,Other,0,0
+B1187,01/28/2025,Other,0,1
+B1188,09/17/2024,Fall,0,0
+B1190,02/07/2025,Musculoskeletal pain,0,0
+B1192,02/25/2025,Musculoskeletal pain,0,0
+B1193,02/27/2024,Musculoskeletal pain,0,0
+B1194,09/19/2023,Musculoskeletal pain,0,0
+B1194,02/28/2025,Fall,0,0
+B1197,08/07/2023,Cardiovascular,0,0
+B1199,09/02/2025,Musculoskeletal pain,0,0
+B1199,09/03/2024,Musculoskeletal pain,0,0
+B1200,03/13/2024,Fall,0,0
+B1202,05/21/2024,Musculoskeletal pain,0,0
+B1205,05/01/2024,Musculoskeletal pain,0,0
+B1205,02/15/2025,Musculoskeletal pain,0,0
+B1208,03/07/2024,Musculoskeletal pain,0,0
+B1215,11/28/2023,Fall,0,0
+B1216,07/20/2023,Other,0,0
+B1217,12/03/2024,Musculoskeletal pain,0,0
+B1218,01/07/2025,Other,0,0
+B1218,09/21/2024,Fall,0,0
+B1219,06/25/2023,Musculoskeletal pain,0,0
+B1220,10/14/2023,Musculoskeletal pain,0,0
+B1221,07/14/2024,Cardiovascular,0,0
+B1222,12/28/2024,Other,0,0
+B1222,03/16/2026,Fall,1,0
+B1223,01/20/2024,Hypoglycemia,0,0
+B1223,07/25/2025,Musculoskeletal pain,0,0
+B1227,05/06/2024,Musculoskeletal pain,1,0
+B1229,01/23/2024,Fall,0,0
+B1229,09/17/2024,Musculoskeletal pain,0,0
+B1231,03/31/2025,Musculoskeletal pain,0,0
+B1233,04/30/2025,Fall,0,0
+B1237,06/11/2025,Musculoskeletal pain,0,0
+B1238,12/04/2024,Other,0,0

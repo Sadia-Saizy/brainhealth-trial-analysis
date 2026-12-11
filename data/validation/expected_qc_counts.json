@@ -1,0 +1,11 @@
+{
+  "raw_visit_rows": 5499,
+  "exact_duplicate_rows_removed": 12,
+  "conflicting_duplicate_pid_visit_pairs": 5,
+  "values_failing_range_checks": 10,
+  "orphan_visit_records": 0,
+  "visits_outside_window": 4,
+  "baseline_issues": 6,
+  "clean_visit_records": 5482,
+  "participants": 1200
+}

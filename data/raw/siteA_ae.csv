@@ -1,0 +1,167 @@
+pid,ae_date,ae_type,serious,related
+A1001,2026-01-19,Fall,0,0
+A1002,2024-12-14,Musculoskeletal pain,0,0
+A1004,2024-08-12,Hypoglycemia,0,1
+A1006,2023-07-21,Fall,0,0
+A1008,2025-05-07,Hypoglycemia,0,0
+A1008,2025-07-01,Musculoskeletal pain,0,1
+A1008,2025-05-10,Fall,0,0
+A1009,2025-08-31,Hypoglycemia,0,0
+A1009,2024-05-31,Musculoskeletal pain,0,0
+A1010,2024-06-28,Other,0,0
+A1012,2024-02-01,Fall,0,0
+A1013,2023-11-03,Musculoskeletal pain,0,0
+A1013,2024-02-24,Musculoskeletal pain,0,0
+A1017,2024-05-15,Musculoskeletal pain,0,0
+A1017,2024-06-07,Fall,0,0
+A1018,2024-11-20,Musculoskeletal pain,0,0
+A1021,2026-03-17,Other,0,0
+A1022,2024-09-06,Musculoskeletal pain,0,0
+A1026,2024-06-22,Hypoglycemia,0,0
+A1027,2023-08-06,Other,0,0
+A1033,2026-01-05,Musculoskeletal pain,0,0
+A1034,2025-03-21,Musculoskeletal pain,0,0
+A1034,2023-11-17,Hypoglycemia,0,0
+A1034,2024-05-03,Other,0,0
+A1034,2025-03-27,Musculoskeletal pain,0,0
+A1039,2024-06-19,Other,0,0
+A1042,2024-10-04,Other,0,1
+A1042,2025-09-05,Cardiovascular,0,0
+A1043,2026-03-25,Musculoskeletal pain,0,0
+A1044,2025-10-07,Musculoskeletal pain,0,0
+A1044,2025-07-30,Hypoglycemia,0,0
+A1045,2024-04-01,Fall,0,0
+A1046,2023-11-19,Musculoskeletal pain,0,0
+A1050,2024-12-03,Hypoglycemia,0,0
+A1050,2023-11-04,Hypoglycemia,0,0
+A1051,2025-07-28,Musculoskeletal pain,0,0
+A1052,2024-10-30,Cardiovascular,0,0
+A1053,2024-10-16,Other,0,0
+A1054,2024-06-25,Other,0,0
+A1055,2024-11-19,Cardiovascular,0,0
+A1055,2024-07-01,Fall,0,0
+A1056,2024-02-17,Fall,0,0
+A1056,2023-12-29,Musculoskeletal pain,0,0
+A1059,2024-08-28,Musculoskeletal pain,0,0
+A1059,2024-03-15,Cardiovascular,0,0
+A1059,2025-04-02,Fall,0,1
+A1061,2024-04-17,Hypoglycemia,0,0
+A1063,2025-04-06,Fall,0,0
+A1065,2024-09-09,Musculoskeletal pain,0,0
+A1065,2025-12-06,Musculoskeletal pain,0,0
+A1066,2024-08-22,Cardiovascular,0,0
+A1067,2024-11-30,Other,0,1
+A1070,2024-09-16,Musculoskeletal pain,0,0
+A1071,2023-03-24,Hypoglycemia,0,0
+A1073,2025-01-13,Musculoskeletal pain,0,0
+A1075,2023-09-18,Other,0,1
+A1077,2024-03-16,Other,1,0
+A1078,2023-10-07,Fall,0,0
+A1080,2024-12-10,Cardiovascular,0,0
+A1082,2023-03-11,Musculoskeletal pain,0,0
+A1083,2024-03-27,Other,0,1
+A1086,2024-09-04,Musculoskeletal pain,0,1
+A1087,2024-04-26,Musculoskeletal pain,0,0
+A1090,2024-08-26,Musculoskeletal pain,0,1
+A1091,2024-05-23,Fall,0,0
+A1093,2025-01-07,Musculoskeletal pain,0,1
+A1096,2025-10-03,Fall,0,1
+A1102,2025-02-02,Other,0,0
+A1103,2024-03-13,Hypoglycemia,0,0
+A1104,2026-01-25,Musculoskeletal pain,0,0
+A1106,2024-11-13,Fall,0,0
+A1106,2024-05-27,Musculoskeletal pain,0,0
+A1106,2025-10-26,Fall,0,0
+A1108,2024-01-25,Musculoskeletal pain,0,0
+A1109,2024-07-04,Hypoglycemia,1,0
+A1110,2024-07-30,Fall,0,0
+A1111,2024-04-26,Musculoskeletal pain,0,0
+A1112,2024-04-20,Musculoskeletal pain,0,0
+A1113,2024-04-15,Other,0,0
+A1113,2024-03-30,Musculoskeletal pain,0,0
+A1123,2024-12-31,Fall,0,0
+A1125,2024-02-08,Cardiovascular,0,0
+A1126,2024-07-19,Fall,0,0
+A1126,2024-08-24,Musculoskeletal pain,0,0
+A1128,2024-06-02,Musculoskeletal pain,0,0
+A1130,2023-07-24,Hypoglycemia,0,0
+A1132,2024-08-14,Musculoskeletal pain,0,1
+A1132,2024-07-04,Musculoskeletal pain,0,1
+A1134,2023-12-06,Hypoglycemia,0,0
+A1137,2025-03-01,Other,0,0
+A1137,2025-09-03,Musculoskeletal pain,0,0
+A1137,2024-09-09,Other,0,0
+A1138,2024-10-23,Fall,0,0
+A1140,2023-12-29,Fall,0,0
+A1141,2025-11-21,Hypoglycemia,1,0
+A1141,2025-01-28,Musculoskeletal pain,1,0
+A1142,2025-07-05,Fall,0,0
+A1142,2025-09-06,Other,0,0
+A1145,2023-11-22,Musculoskeletal pain,0,0
+A1147,2025-02-09,Musculoskeletal pain,0,0
+A1149,2025-11-06,Fall,0,1
+A1156,2025-01-25,Fall,0,1
+A1162,2023-04-01,Cardiovascular,0,0
+A1162,2024-06-04,Other,0,0
+A1163,2025-02-27,Other,0,1
+A1165,2023-09-12,Fall,0,0
+A1165,2025-02-26,Hypoglycemia,1,0
+A1168,2024-01-05,Fall,0,0
+A1168,2024-10-26,Other,0,1
+A1168,2025-07-17,Fall,0,0
+A1174,2026-01-12,Other,0,0
+A1175,2024-05-03,Other,0,0
+A1177,2024-01-23,Other,0,0
+A1180,2023-11-28,Musculoskeletal pain,1,0
+A1181,2025-01-21,Other,0,0
+A1182,2026-03-06,Musculoskeletal pain,0,0
+A1184,2024-04-13,Other,0,0
+A1185,2025-10-27,Cardiovascular,0,0
+A1191,2024-05-03,Cardiovascular,0,0
+A1191,2024-05-04,Other,0,0
+A1193,2024-05-31,Other,0,0
+A1194,2024-05-19,Fall,0,0
+A1195,2025-06-09,Musculoskeletal pain,0,0
+A1196,2024-06-17,Fall,0,0
+A1198,2025-12-25,Other,0,1
+A1198,2025-05-14,Fall,0,0
+A1204,2024-07-26,Cardiovascular,0,0
+A1205,2024-08-19,Musculoskeletal pain,0,0
+A1205,2024-08-15,Fall,0,0
+A1208,2025-01-31,Other,0,0
+A1209,2024-06-19,Fall,0,0
+A1212,2024-11-28,Fall,0,0
+A1214,2023-10-01,Musculoskeletal pain,0,0
+A1216,2023-10-05,Fall,0,0
+A1216,2023-09-05,Hypoglycemia,0,0
+A1217,2025-05-11,Musculoskeletal pain,0,0
+A1218,2025-02-11,Fall,0,0
+A1218,2024-12-25,Musculoskeletal pain,0,0
+A1218,2026-01-02,Musculoskeletal pain,0,0
+A1219,2023-11-22,Musculoskeletal pain,0,0
+A1221,2024-03-07,Cardiovascular,0,0
+A1222,2025-05-28,Musculoskeletal pain,0,0
+A1222,2025-01-04,Hypoglycemia,0,0
+A1223,2024-06-02,Fall,0,0
+A1231,2023-12-02,Cardiovascular,0,0
+A1231,2024-11-24,Hypoglycemia,0,0
+A1241,2025-06-10,Other,0,0
+A1242,2024-05-06,Musculoskeletal pain,0,0
+A1243,2024-01-12,Musculoskeletal pain,0,0
+A1244,2024-01-28,Musculoskeletal pain,0,1
+A1246,2025-10-06,Fall,0,0
+A1246,2025-05-24,Musculoskeletal pain,0,0
+A1246,2025-02-25,Musculoskeletal pain,0,0
+A1250,2024-07-26,Musculoskeletal pain,0,0
+A1251,2025-05-14,Cardiovascular,0,0
+A1251,2025-04-24,Other,0,0
+A1252,2023-09-21,Musculoskeletal pain,0,1
+A1253,2024-06-14,Fall,0,1
+A1253,2024-03-07,Musculoskeletal pain,0,0
+A1254,2024-04-17,Fall,0,0
+A1255,2025-05-05,Other,1,0
+A1256,2025-06-24,Musculoskeletal pain,0,0
+A1257,2025-09-24,Musculoskeletal pain,0,0
+A1258,2025-07-28,Musculoskeletal pain,0,0
+A1258,2026-04-28,Hypoglycemia,0,0
+A1259,2023-11-20,Musculoskeletal pain,0,1

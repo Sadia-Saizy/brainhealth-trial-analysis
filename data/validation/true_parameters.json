@@ -1,0 +1,72 @@
+{
+  "n_per_site": {
+    "A": 260,
+    "B": 240,
+    "C": 250,
+    "D": 230,
+    "E": 220
+  },
+  "visit_months": [
+    0,
+    6,
+    12,
+    18,
+    24
+  ],
+  "slope_selfguided_sd_per_year": 0.06,
+  "slope_direct_struct_minus_sg": 0.027,
+  "pa_effect_on_slope_per_min": 0.0002,
+  "pa_change_12m_mean": {
+    "SG": 40.0,
+    "STRUCT": 80.0
+  },
+  "pa_change_12m_sd": 55.0,
+  "sbp_change_12m_mean": {
+    "SG": -3.0,
+    "STRUCT": -6.0
+  },
+  "slope_age_per_year": -0.004,
+  "slope_apoe4": -0.02,
+  "intercept_age_per_year": -0.03,
+  "intercept_educ_per_year": 0.05,
+  "intercept_apoe4": -0.1,
+  "sd_random_intercept": 0.8,
+  "sd_random_slope": 0.08,
+  "corr_intercept_slope": 0.2,
+  "event_base_rate_per_year": 0.045,
+  "event_hr_struct": 0.75,
+  "event_hr_per_year_age": 1.06,
+  "event_hr_apoe4": 1.6,
+  "dropout_base_per_visit": 0.035,
+  "slope_total_struct_minus_sg": 0.035,
+  "slope_indirect_via_pa": 0.008,
+  "proportion_mediated": 0.229,
+  "composite_scale_factor": 0.977,
+  "expected_composite_slope_SG_per_year": 0.0586,
+  "expected_composite_slope_diff_per_year": 0.0342,
+  "expected_composite_diff_at_24m": 0.0684,
+  "expected_composite_direct_effect_per_year": 0.0264,
+  "expected_composite_indirect_effect_per_year": 0.0078,
+  "n_randomized": 1200,
+  "n_by_arm": {
+    "STRUCT": 600,
+    "SG": 600
+  },
+  "n_visit_records_clean": 5482,
+  "n_events": 107,
+  "n_events_by_arm": {
+    "SG": 61,
+    "STRUCT": 46
+  },
+  "n_completed_m24": 1009,
+  "n_ae_records": 778,
+  "injected_data_problems": {
+    "B_minus999_baseline": 6,
+    "D_exact_duplicate_rows": 12,
+    "D_conflicting_duplicate_rows": 5,
+    "D_sbp_keying_errors": 6,
+    "D_trailsB_zero": 4,
+    "D_out_of_window_visits": 4
+  },
+  "seed": 20
+}
